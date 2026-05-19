@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piškvorky - Hra</title>
+    <link rel="icon" href="favicon.ico.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Piškvorky proti robotovi</h1>
+
+    <nav>
+        <a href="index.html">Domů</a>
+        <a href="hra.html">Hrát</a>
+        <a href="about.html">O projektu</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="box">
+        <h2>Hra</h2>
+
+        <p>
+            Hráč = X<br>
+            Robot = O
+        </p>
+
+        <div id="gameBoard"></div>
+
+        <p id="message"></p>
+
+        <button onclick="resetGame()">Restart hry</button>
+    </section>
+
+    <section class="box">
+        <h2>Nastavení hráče</h2>
+
+        <form id="playerForm">
+            <label for="playerName">Jméno hráče:</label>
+            <input type="text" id="playerName" placeholder="Napiš jméno">
+
+            <button type="submit">Uložit jméno</button>
+        </form>
+
+        <p id="savedPlayer"></p>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
